@@ -1,0 +1,374 @@
+/* =====================================================
+   GLOBAL
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f7fb;
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.card-header{
+    font-weight:600;
+}
+
+.btn{
+    border-radius:10px;
+    font-weight:500;
+}
+
+.form-control{
+    border-radius:10px;
+    min-height:48px;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#0d6efd;
+}
+
+/* =====================================================
+   REGISTRATION SCREEN
+===================================================== */
+
+#registrationScreen{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px 15px;
+}
+
+#registrationScreen .row{
+    width:100%;
+    justify-content:center;
+}
+
+#registrationScreen .card{
+    width:100%;
+    max-width:700px;
+    margin:auto;
+}
+
+#registrationScreen .card-header{
+    padding:20px;
+    font-size:24px;
+    text-align:center;
+}
+
+#registrationScreen .card-body{
+    padding:30px;
+}
+
+#registrationScreen .alert{
+    font-size:15px;
+    line-height:1.8;
+}
+
+#registrationScreen .btn{
+    height:50px;
+    font-size:16px;
+}
+
+/* =====================================================
+   EXAM SCREEN
+===================================================== */
+
+#examScreen{
+    min-height:100vh;
+}
+
+#questionContainer{
+    min-height:350px;
+}
+
+.question-title{
+    font-size:22px;
+    font-weight:600;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.form-check{
+    padding:15px;
+    border:1px solid #e5e7eb;
+    border-radius:10px;
+    margin-bottom:12px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.form-check:hover{
+    background:#f8fafc;
+}
+
+.form-check-input{
+    margin-top:6px;
+}
+
+.form-check-label{
+    cursor:pointer;
+    width:100%;
+}
+
+/* =====================================================
+   TIMER
+===================================================== */
+
+#timer{
+    font-size:18px;
+    padding:10px 15px;
+    font-weight:700;
+}
+
+/* =====================================================
+   PROGRESS BAR
+===================================================== */
+
+.progress{
+    height:12px;
+    border-radius:20px;
+}
+
+.progress-bar{
+    transition:0.4s;
+}
+
+/* =====================================================
+   QUESTION PALETTE
+===================================================== */
+
+#questionPalette{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    max-height:600px;
+    overflow-y:auto;
+}
+
+.palette-btn{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.palette-unanswered{
+    background:#f8f9fa;
+    color:#000;
+    border:1px solid #dee2e6;
+}
+
+.palette-current{
+    background:#0d6efd;
+    color:#fff;
+}
+
+.palette-answered{
+    background:#198754;
+    color:#fff;
+}
+
+.palette-review{
+    background:#fd7e14;
+    color:#fff;
+}
+
+/* =====================================================
+   ANALYTICS
+===================================================== */
+
+.analytics-card{
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.analytics-card h2{
+    font-size:32px;
+    font-weight:700;
+}
+
+.analytics-card p{
+    margin-bottom:0;
+}
+
+#analyticsChart{
+    max-height:350px;
+}
+
+/* =====================================================
+   RESULT SCREEN
+===================================================== */
+
+.result-header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.result-score{
+    font-size:48px;
+    font-weight:700;
+    color:#0d6efd;
+}
+
+.result-pass{
+    color:#198754;
+    font-weight:700;
+}
+
+.result-fail{
+    color:#dc3545;
+    font-weight:700;
+}
+
+.review-question{
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    background:#fff;
+}
+
+.review-correct{
+    border-left:5px solid #198754;
+}
+
+.review-wrong{
+    border-left:5px solid #dc3545;
+}
+
+.review-answer{
+    margin-top:10px;
+    font-size:14px;
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar{
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+.navbar-brand{
+    font-weight:700;
+}
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal-content{
+    border:none;
+    border-radius:15px;
+}
+
+.modal-header{
+    background:#f8f9fa;
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#b8b8b8;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#f1f1f1;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:992px){
+
+    #questionPalette{
+        max-height:250px;
+    }
+
+    .palette-btn{
+        width:42px;
+        height:42px;
+    }
+
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:768px){
+
+    #registrationScreen .card-body{
+        padding:20px;
+    }
+
+    .question-title{
+        font-size:18px;
+    }
+
+    #questionContainer{
+        min-height:auto;
+    }
+
+    .palette-btn{
+        width:38px;
+        height:38px;
+        font-size:12px;
+    }
+
+    .result-score{
+        font-size:36px;
+    }
+
+    #timer{
+        font-size:15px;
+    }
+
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media(max-width:576px){
+
+    .navbar-brand{
+        font-size:14px;
+    }
+
+    .palette-btn{
+        width:35px;
+        height:35px;
+    }
+
+    .btn{
+        font-size:14px;
+    }
+
+}
